@@ -1,0 +1,27 @@
+<h2>Simple Form</h2>
+
+<form (ngSubmit)="handleSubmit()" #myForm="ngForm">
+
+  <input 
+    type="text" 
+    name="username" 
+    placeholder="Enter name"
+    [(ngModel)]="formData.username"
+    required
+  />
+
+  <input 
+    type="email" 
+    name="email" 
+    placeholder="Enter email"
+    [(ngModel)]="formData.email"
+    required
+  />
+
+  <button type="submit">Submit</button>
+
+</form>
+
+<p>Submitted Data:</p>
+<p>Name: {{ formData.username }}</p>
+<p>Email: {{ formData.email }}</p>

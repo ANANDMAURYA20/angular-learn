@@ -1,0 +1,31 @@
+select{
+    display: flex;
+    align-items: center;
+    justify-content: center
+}
+
+button{
+    margin: 10px;
+    padding: 10px;
+    font-size: 16px;
+    background-color: lightgreen;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+h2{
+    color:red;
+    font-size: 24px;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+h1{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: red;
+}
